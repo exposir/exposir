@@ -1,6 +1,6 @@
 {
-  "total_views": 131,
-  "total_uniques": 50,
+  "total_views": 132,
+  "total_uniques": 51,
   "daily": {
     "2025-12-22": {
       "views": 1,
@@ -1437,7 +1437,19 @@
     "2026-12-08": {
       "views": 0,
       "uniques": 0
+    },
+    "2026-12-09": {
+      "views": 1,
+      "uniques": 1
+    },
+    "2026-12-10": {
+      "views": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "views": 0,
+      "uniques": 0
     }
   },
-  "updated_at": "2026-12-11T08:41:41.833Z"
+  "updated_at": "2026-12-12T08:58:23.815Z"
 }
